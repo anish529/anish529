@@ -74,19 +74,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anish529&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anish529&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
-</p>
-
-<!-- Contribution Snake Animation (requires the GitHub Actions workflow below) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anish529/anish529/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anish529/anish529/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/anish529/anish529/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
 ---
 
 ## 📫 Connect With Me
