@@ -1,7 +1,4 @@
-<!-- Animated Top Wave Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:313244,100:7aa2f7&height=180&section=header&text=Anish%20Kumar%20Prajapati&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Java%20Backend%20Developer%20%7C%20DSA%20%26%20Systems%20Enthusiast&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
-</p>
+
 
 <!-- Animated Typing Intro -->
 <p align="center">
