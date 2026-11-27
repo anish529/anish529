@@ -76,35 +76,6 @@ Backend Development
 ```
 
 ---
-
-## 🚀 Featured Projects
-
-### 🤖 Mewar University Chatbot
-
-A Flask-based chatbot designed to provide useful university-related information.
-
-**Tech:** `Python` `Flask` `HTML` `CSS` `JavaScript`
-
-### 🌦️ Weather Web Application
-
-A responsive weather application that displays weather information using a web API.
-
-**Tech:** `HTML` `CSS` `JavaScript`
-
-### 👤 Face Recognition System
-
-A face recognition project developed during AI/ML/DL training.
-
-**Tech:** `Python` `AI/ML` `Computer Vision`
-
-### 📥 Multithread Downloader
-
-A Java-based downloader project demonstrating multithreading and file downloading concepts.
-
-**Tech:** `Java` `Multithreading`
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
