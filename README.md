@@ -61,48 +61,6 @@ I enjoy learning new technologies, solving coding problems, and turning ideas in
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anish529&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
----
-
-## 🏆 My Goals
-
-```text
-☑ Learn Core Java
-☑ Build Java Projects
-☑ Learn SQL & JDBC
-☑ Start Spring Boot
-☐ Master DSA
-☐ Build REST APIs
-☐ Build Production-Level Backend Projects
-☐ Contribute to Open Source
-☐ Become a Java Backend Developer
-```
-
----
-
-## 📈 My Developer Journey
-
-```text
-Student
-   ↓
-Java
-   ↓
-DSA
-   ↓
-SQL & DBMS
-   ↓
-JDBC
-   ↓
-Spring Boot
-   ↓
-REST APIs
-   ↓
-Backend Development
-   ↓
-🚀 Java Backend Developer
-```
-
----
-
 ## 📫 Connect With Me
 
 <p>
