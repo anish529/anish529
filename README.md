@@ -45,36 +45,6 @@ I enjoy learning new technologies, solving coding problems, and turning ideas in
 
 ---
 
-## 📚 Currently Learning
-
-```text
-Java
- ├── Core Java
- ├── OOP
- ├── Collections
- ├── Exception Handling
- ├── Multithreading
- └── JDBC
-
-DSA
- ├── Arrays
- ├── Strings
- ├── Searching
- ├── Sorting
- ├── Linked List
- ├── Stack & Queue
- ├── Trees
- ├── Graphs
- └── Dynamic Programming
-
-Backend Development
- ├── SQL
- ├── Spring
- ├── Spring Boot
- ├── REST APIs
- └── Database Integration
-```
-
 ---
 ## 📊 GitHub Stats
 
